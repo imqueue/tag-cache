@@ -1,6 +1,6 @@
 {
   "name": "@imqueue/tag-cache",
-  "version": "3.0.16",
+  "version": "3.0.17",
   "description": "Tagged Cache implementation over redis",
   "keywords": [],
   "scripts": {
@@ -30,7 +30,7 @@
   "author": "imqueue.com <support@imqueue.com>",
   "license": "GPL-3.0-only",
   "dependencies": {
-    "@imqueue/rpc": "^3.14.0",
+    "@imqueue/rpc": "^3.14.1",
     "ioredis": "^6.1.1"
   },
   "devDependencies": {
