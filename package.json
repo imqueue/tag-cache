@@ -31,7 +31,7 @@
   "license": "GPL-3.0-only",
   "dependencies": {
     "@imqueue/rpc": "^3.14.1",
-    "ioredis": "^5.11.1"
+    "ioredis": "^6.1.1"
   },
   "devDependencies": {
     "@types/node": "^24.9.1",
